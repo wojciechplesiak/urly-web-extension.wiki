@@ -1,3 +1,7 @@
+# v1.3
+* New name - Urly
+* Minor translation improvements
+
 # v1.2
 * New icon
 * New css
